@@ -11,5 +11,5 @@ for n in numbers:
         index_ids[n] += 1
     else:
        index_ids[n]=1
-sorted_ids = dict(sorted(index_ids.items(), key=lambda item: item[1], reverse=True))
-print(sorted_ids)
+sorted_ids = dict(sorted(index_ids.items(), key=lambda item: item[1]))
+print(list(sorted_ids)[:3])
