@@ -1,4 +1,3 @@
-instructions = set({"r", "o", "y", "g", "b", "v"})
 bad_instruction = "?"
 total_instructions = 0
 
