@@ -45,9 +45,6 @@ def execute_button(btn, value):
         return single_digit(btn, value)
 
 
-button_sequences = set()
-ans = set()
-
 # attempt one was combinations and just running them... that was taking waaayyy too long.
 # The proper way to do this is to treat the buttons as nodes, and use BFS (breadth first search)
 
